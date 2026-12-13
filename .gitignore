@@ -1,0 +1,22 @@
+﻿# Secrets & API Keys (NEVER push these to a public repo)
+.env
+*.env
+.env.*
+
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Frontend Dependencies & Build Output
+frontend/node_modules/
+frontend/dist/
+
+# Local Databases & Generated Media
+*.db
+*.db-journal
+backend/static/cards/*.png
+backend/static/cards/*.wav
+backend/static/cards/*.mp3
+.DS_Store

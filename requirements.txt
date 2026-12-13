@@ -1,0 +1,25 @@
+# Core Backend & API
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+websockets>=13.0
+pydantic>=2.10.0
+python-dotenv>=1.0.1
+python-multipart>=0.0.12
+
+# Visual Journey Card & Acoustic Sidecar
+pillow>=11.0.0
+numpy>=2.0.0
+
+# LiveKit Agents & Providers
+livekit>=1.0.0
+livekit-api>=1.0.0
+livekit-agents[sarvam,google]>=1.5.0
+livekit-plugins-silero>=1.0.0
+
+# LLM Client for Evals & Direct Tools
+google-genai>=1.0.0
+httpx>=0.28.0
+
+# Testing & Evals
+pytest>=8.3.0
+pytest-asyncio>=0.25.0

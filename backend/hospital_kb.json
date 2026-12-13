@@ -1,0 +1,90 @@
+{
+  "hospital_id": "pranacare-blr-01",
+  "version": "1.0.0",
+  "entries": [
+    {
+      "policy_id": "POL-OPD-001",
+      "category": "opd_hours",
+      "title": "OPD & Diagnostic Center Operating Hours",
+      "keywords": ["opd", "timings", "hours", "open", "sunday", "morning", "evening", "weekend", "samay", "kab khulta", "time"],
+      "content": "Outpatient Department (OPD) consultations run Monday to Saturday from 8:30 AM to 8:00 PM (Morning session 8:30 AM - 1:30 PM, Evening session 4:00 PM - 8:00 PM). Diagnostics & Blood Collection Center opens at 6:30 AM Monday to Saturday and 7:00 AM to 1:00 PM on Sundays. The 24x7 Emergency & Trauma Wing remains open all days including public holidays."
+    },
+    {
+      "policy_id": "POL-PREP-001",
+      "category": "lab_prep",
+      "title": "Fasting Blood Tests (FBS, Lipid Profile, HbA1c, LFT)",
+      "keywords": ["fasting", "blood test", "lipid", "sugar", "glucose", "khali pet", "khaana", "upvas", "water", "paani", "tea", "chai", "coffee"],
+      "content": "For Fasting Blood Sugar (FBS) and Lipid Profile tests, 10 to 12 hours of overnight fasting is required. Plain drinking water is permitted and encouraged; however, tea, coffee, milk, juice, and solid food are strictly not allowed before sample collection. Regular morning BP or thyroid medicines may be taken with plain water unless your doctor instructed otherwise; diabetic tablets/insulin should wait until after the blood draw."
+    },
+    {
+      "policy_id": "POL-PREP-002",
+      "category": "scan_prep",
+      "title": "Abdominal & Pelvic Ultrasound (USG) Preparation",
+      "keywords": ["ultrasound", "usg", "sonography", "scan", "abdomen", "pelvis", "bladder", "pet scan", "paani peena"],
+      "content": "For Whole Abdomen Ultrasound, 6 hours of fasting before the scan is required to reduce bowel gas. For Pelvic or KUB Ultrasound, patients must drink 3 to 4 glasses (about 750 ml) of plain water 45 to 60 minutes prior to the appointment and avoid urinating so the bladder is comfortably full."
+    },
+    {
+      "policy_id": "POL-PREP-003",
+      "category": "cardiac_prep",
+      "title": "Cardiac Treadmill Test (TMT) & Echocardiogram Prep",
+      "keywords": ["tmt", "treadmill", "echo", "ecg", "stress test", "cardiology", "heart test", "shoes"],
+      "content": "For a Treadmill Stress Test (TMT), eat only a light meal at least 2 hours before the test, wear comfortable walking/running shoes and loose clothing, and do not apply chest lotions or oils. Ask your cardiologist in advance whether beta-blocker medications should be paused before TMT. Standard 2D Echo and resting ECG require no fasting."
+    },
+    {
+      "policy_id": "POL-PREP-004",
+      "category": "scan_prep",
+      "title": "MRI & Contrast CT Scan Safety Guidelines",
+      "keywords": ["mri", "ct", "contrast", "creatinine", "metal", "pacemaker", "metallic implant", "kidney"],
+      "content": "For Contrast CT or Contrast MRI scans, 4 hours of fasting and a recent Serum Creatinine report (within 15 days) are required. Patients with pacemakers, metallic implants, aneurysm clips, or pregnancy must inform the radiology desk prior to MRI scheduling."
+    },
+    {
+      "policy_id": "POL-BILL-001",
+      "category": "billing_insurance",
+      "title": "Billing, Cashless Insurance & TPA Desk Policy",
+      "keywords": ["bill", "billing", "insurance", "cashless", "tpa", "star health", "hdfc", "icici", "cghs", "echs", "refund", "payment", "upi", "paise", "claim"],
+      "content": "PranaCare accepts UPI, credit/debit cards, NEFT, and cash up to statutory limits. Cashless TPA coverage is available for inpatient admissions and day-care procedures with Star Health, HDFC Ergo, ICICI Lombard, Niva Bupa, Medi Assist, and CGHS/ECHS panels. TPA Pre-Authorization desk (Ground Floor, Counter 3) operates 8:00 AM to 8:00 PM. OPD consultations and routine diagnostic tests are generally pay-and-reimburse unless covered by corporate OPD cashless plans. Detailed billing breakdowns or disputed charges require verified patient identity and TPA desk review."
+    },
+    {
+      "policy_id": "POL-REP-001",
+      "category": "reports",
+      "title": "Lab & Radiology Report Turnaround and Verification",
+      "keywords": ["report", "reports", "lab report", "result", "ready", "download", "whatsapp", "collect", "kab aayega"],
+      "content": "Routine blood tests (CBC, FBS, Lipid Profile, LFT, KFT) are ready within 4 to 6 hours of sample collection. Thyroid and HbA1c take 6 to 8 hours; Ultrasound and X-Ray reports take 2 hours; CT/MRI reports take 12 to 24 hours. For patient privacy, report status and clinical values are shared over phone only after verifying registered phone number plus Date of Birth or OTP."
+    },
+    {
+      "policy_id": "POL-APPT-001",
+      "category": "appointments",
+      "title": "Appointment Booking, Rescheduling & No-Show Policy",
+      "keywords": ["book", "appointment", "reschedule", "cancel", "late", "delay", "token", "no show", "slot", "badalna"],
+      "content": "OPD appointments can be booked up to 14 days in advance. Patients should arrive 15 minutes before their slot to activate their digital queue token at Reception Kiosk or via PranaLine. Rescheduling is free up to 2 hours before the appointment time. If a patient arrives more than 25 minutes late, Reception assigns the next available waitlisted slot."
+    },
+    {
+      "policy_id": "POL-EMG-001",
+      "category": "emergency",
+      "title": "24x7 Emergency, Trauma & Ambulance Services",
+      "keywords": ["emergency", "ambulance", "trauma", "108", "casualty", "icu", "critical", "urgent"],
+      "content": "PranaCare's 24x7 Emergency & Trauma Bay (Ground Floor, Gate 2) handles cardiac emergencies, stroke, breathing distress, fractures, and acute trauma immediately with zero prior booking needed. Call +91-80-4000-1080 for hospital ACLS ambulance dispatch or national helpline 108."
+    },
+    {
+      "policy_id": "POL-FAC-001",
+      "category": "facilities",
+      "title": "Senior Citizen Priority, Wheelchairs, Parking & Pharmacy",
+      "keywords": ["wheelchair", "senior", "parking", "pharmacy", "medicine", "dawai", "canteen", "lift", "elevator"],
+      "content": "Complimentary wheelchairs and dedicated Senior Citizen Priority Desk assistance are available at Gate 1 Main Lobby. The 24-hour In-House Pharmacy is located on the Ground Floor beside the Main Lobby. Basement valet and paid patient parking is available from 6:00 AM to 11:00 PM."
+    },
+    {
+      "policy_id": "POL-DEPT-001",
+      "category": "departments",
+      "title": "Departments, Pediatrics Vaccination & Gynecology Clinic",
+      "keywords": ["cardiology", "orthopedics", "pediatrics", "gynecology", "general medicine", "vaccine", "vaccination", "bacha", "pregnancy", "heart", "bone"],
+      "content": "PranaCare operates 6 core OPD wings: Cardiology (2nd Floor Wing A), General Medicine (1st Floor Wing A), Orthopedics (1st Floor Wing B), Pediatrics & Child Vaccination Clinic (Ground Floor Wing B, 9:00 AM - 6:00 PM), Gynecology & Antenatal Clinic (3rd Floor Wing A), and Diagnostics & Lab (Ground Floor Wing A)."
+    },
+    {
+      "policy_id": "POL-POST-001",
+      "category": "post_visit",
+      "title": "Post-Visit Follow-up & Discharge Summary Support",
+      "keywords": ["follow up", "followup", "discharge", "review", "stitches", "medicine reminder", "checkup", "dobara"],
+      "content": "Post-consultation follow-up notes, discharge summaries, and 7-day review appointment reminders can be logged through Reception or PranaLine. One complimentary follow-up visit is valid within 7 days of the original OPD consultation with the same specialist (excluding diagnostic tests)."
+    }
+  ]
+}

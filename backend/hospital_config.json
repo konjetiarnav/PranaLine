@@ -1,0 +1,221 @@
+{
+  "hospital_id": "pranacare-blr-01",
+  "hospital_name": "PranaCare Multi-Specialty Hospital",
+  "short_name": "PranaCare",
+  "city": "Bengaluru",
+  "address": "142 Indiranagar 100 Feet Road, HAL 2nd Stage, Bengaluru 560038",
+  "emergency_helpline": "+91-80-4000-1080",
+  "front_desk_phone": "+91-80-4000-2200",
+  "languages_supported": ["hi-IN", "en-IN", "kn-IN"],
+  "default_language": "hi-IN",
+  "greeting_script": "Namaste, PranaCare Hospital—I can help with appointments, lab reports, or clinic queries. How may I assist you?",
+  "journey_states": [
+    "NEW_CALLER",
+    "VERIFIED",
+    "PRE_VISIT_INTAKE",
+    "BOOKED",
+    "IN_HOSPITAL",
+    "POST_VISIT_FOLLOWUP",
+    "ESCALATED"
+  ],
+  "allowed_state_transitions": {
+    "NEW_CALLER": ["NEW_CALLER", "VERIFIED", "PRE_VISIT_INTAKE", "ESCALATED"],
+    "VERIFIED": ["VERIFIED", "PRE_VISIT_INTAKE", "BOOKED", "IN_HOSPITAL", "POST_VISIT_FOLLOWUP", "ESCALATED"],
+    "PRE_VISIT_INTAKE": ["PRE_VISIT_INTAKE", "VERIFIED", "BOOKED", "ESCALATED"],
+    "BOOKED": ["BOOKED", "PRE_VISIT_INTAKE", "IN_HOSPITAL", "POST_VISIT_FOLLOWUP", "ESCALATED"],
+    "IN_HOSPITAL": ["IN_HOSPITAL", "BOOKED", "POST_VISIT_FOLLOWUP", "ESCALATED"],
+    "POST_VISIT_FOLLOWUP": ["POST_VISIT_FOLLOWUP", "BOOKED", "VERIFIED", "ESCALATED"],
+    "ESCALATED": ["ESCALATED", "VERIFIED", "BOOKED", "IN_HOSPITAL", "POST_VISIT_FOLLOWUP"]
+  },
+  "escalation_rules": {
+    "acoustic_distress_red_threshold": 75,
+    "acoustic_distress_amber_threshold": 55,
+    "misrecognition_amber_threshold": 2,
+    "identity_verification_required_for": [
+      "check_billing_and_report_status",
+      "reschedule_sensitive_details"
+    ],
+    "red_override_scripts": {
+      "en": "I am detecting an urgent medical situation. Please stay on the line—I am immediately connecting our on-duty emergency nurse and sharing your details now. If you have severe chest pain or trouble breathing, please go to the nearest Emergency Room or call 108 right away.",
+      "hi": "Main samajh rahi hoon ki yeh ek urgent medical situation hai. Kripya line par bane rahein—main turant hamare on-duty emergency nurse ko aapki details ke saath connect kar rahi hoon. Agar aapko tez seene mein dard ya saans lene mein takleef hai, toh kripya turant Emergency Room jayein ya 108 par call karein.",
+      "kn": "Idhu thakshanada vaidyakīya paristhiti endu nanage thilidide. Dayavittu line-nalli iri—naanu eegale namma duty emergency nurse-ge nimma vivaragalondige connect maaduttiddene. Nimge theevra ede novu athava usiraatada thondare iddare, dayavittu thakshana Emergency Room-ge banni athava 108-ge call maadi."
+    },
+    "amber_callback_scripts": {
+      "en": "I want to make sure a hospital coordinator handles this properly for you. I have logged a priority callback ticket with your details so our staff can call you back shortly.",
+      "hi": "Main chahti hoon ki hamare hospital coordinator isko sahi se handle karein. Maine aapki details ke saath ek priority callback ticket bana diya hai, hamare staff jaldi hi aapko call karenge.",
+      "kn": "Namma hospital coordinator idannu sariyaagi handle maadabeku endu naanu bayasuttene. Nimma vivaragalondige priority callback ticket create maadiddene, namma staff sheeghradalle nimge call maaduttare."
+    }
+  },
+  "departments": [
+    {
+      "department_id": "CARD",
+      "name": "Cardiology",
+      "floor": "2nd Floor, Wing A",
+      "token_prefix": "CD",
+      "avg_consult_minutes": 20,
+      "default_prep": "Bring previous ECG/Echo reports and list of current BP or heart medications."
+    },
+    {
+      "department_id": "GENM",
+      "name": "General Medicine",
+      "floor": "1st Floor, Wing A",
+      "token_prefix": "GM",
+      "avg_consult_minutes": 15,
+      "default_prep": "Carry recent prescriptions or fever/vitals log if available."
+    },
+    {
+      "department_id": "ORTH",
+      "name": "Orthopedics",
+      "floor": "1st Floor, Wing B",
+      "token_prefix": "OR",
+      "avg_consult_minutes": 20,
+      "default_prep": "Bring prior X-ray, MRI films, or discharge summary if applicable."
+    },
+    {
+      "department_id": "PEDI",
+      "name": "Pediatrics",
+      "floor": "Ground Floor, Wing B",
+      "token_prefix": "PD",
+      "avg_consult_minutes": 15,
+      "default_prep": "Bring child immunization/vaccination card and weight history."
+    },
+    {
+      "department_id": "GYNE",
+      "name": "Gynecology",
+      "floor": "3rd Floor, Wing A",
+      "token_prefix": "GY",
+      "avg_consult_minutes": 20,
+      "default_prep": "Bring prior ultrasound scans and prenatal or lab records."
+    },
+    {
+      "department_id": "DIAG",
+      "name": "Diagnostics & Lab",
+      "floor": "Ground Floor, Wing A",
+      "token_prefix": "LB",
+      "avg_consult_minutes": 10,
+      "default_prep": "Check test-specific fasting or full-bladder instructions before arrival."
+    }
+  ],
+  "doctors": [
+    {
+      "doctor_id": "DOC-101",
+      "name": "Dr. Kavita Rao",
+      "department": "Cardiology",
+      "qualification": "MD, DM (Cardiology)",
+      "languages": ["English", "Hindi", "Kannada"],
+      "consultation_fee_inr": 900,
+      "room_number": "204",
+      "opd_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+    },
+    {
+      "doctor_id": "DOC-102",
+      "name": "Dr. Arjun Mehta",
+      "department": "Cardiology",
+      "qualification": "MD, DNB (Cardiology)",
+      "languages": ["English", "Hindi"],
+      "consultation_fee_inr": 850,
+      "room_number": "206",
+      "opd_days": ["Mon", "Wed", "Fri", "Sat"]
+    },
+    {
+      "doctor_id": "DOC-103",
+      "name": "Dr. Rajesh Nair",
+      "department": "General Medicine",
+      "qualification": "MBBS, MD (Internal Medicine)",
+      "languages": ["English", "Hindi", "Kannada"],
+      "consultation_fee_inr": 600,
+      "room_number": "102",
+      "opd_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+    },
+    {
+      "doctor_id": "DOC-104",
+      "name": "Dr. Priya Sharma",
+      "department": "General Medicine",
+      "qualification": "MBBS, MD (General Medicine)",
+      "languages": ["English", "Hindi"],
+      "consultation_fee_inr": 550,
+      "room_number": "105",
+      "opd_days": ["Mon", "Tue", "Thu", "Fri", "Sat"]
+    },
+    {
+      "doctor_id": "DOC-105",
+      "name": "Dr. Vikram Deshmukh",
+      "department": "Orthopedics",
+      "qualification": "MS (Orthopedics), Joint Replacement",
+      "languages": ["English", "Hindi", "Kannada"],
+      "consultation_fee_inr": 800,
+      "room_number": "114",
+      "opd_days": ["Mon", "Tue", "Wed", "Thu", "Fri"]
+    },
+    {
+      "doctor_id": "DOC-106",
+      "name": "Dr. Sneha Kulkarni",
+      "department": "Orthopedics",
+      "qualification": "MS (Ortho), Sports Injury",
+      "languages": ["English", "Hindi", "Kannada"],
+      "consultation_fee_inr": 750,
+      "room_number": "118",
+      "opd_days": ["Tue", "Thu", "Fri", "Sat"]
+    },
+    {
+      "doctor_id": "DOC-107",
+      "name": "Dr. Anil Kumar",
+      "department": "Pediatrics",
+      "qualification": "MD (Pediatrics)",
+      "languages": ["English", "Hindi", "Kannada"],
+      "consultation_fee_inr": 600,
+      "room_number": "G12",
+      "opd_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+    },
+    {
+      "doctor_id": "DOC-108",
+      "name": "Dr. Meera Iyer",
+      "department": "Pediatrics",
+      "qualification": "DCH, DNB (Pediatrics)",
+      "languages": ["English", "Hindi", "Kannada"],
+      "consultation_fee_inr": 650,
+      "room_number": "G14",
+      "opd_days": ["Mon", "Wed", "Thu", "Sat"]
+    },
+    {
+      "doctor_id": "DOC-109",
+      "name": "Dr. Sunita Hegde",
+      "department": "Gynecology",
+      "qualification": "MS (OBG)",
+      "languages": ["English", "Hindi", "Kannada"],
+      "consultation_fee_inr": 750,
+      "room_number": "301",
+      "opd_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+    },
+    {
+      "doctor_id": "DOC-110",
+      "name": "Dr. Deepa Menon",
+      "department": "Gynecology",
+      "qualification": "MD (OBG), Laparoscopy",
+      "languages": ["English", "Hindi"],
+      "consultation_fee_inr": 800,
+      "room_number": "305",
+      "opd_days": ["Tue", "Wed", "Fri", "Sat"]
+    },
+    {
+      "doctor_id": "DOC-111",
+      "name": "Dr. Karthik Gowda",
+      "department": "Diagnostics & Lab",
+      "qualification": "MD (Radiology)",
+      "languages": ["English", "Kannada", "Hindi"],
+      "consultation_fee_inr": 500,
+      "room_number": "G03",
+      "opd_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+    },
+    {
+      "doctor_id": "DOC-112",
+      "name": "Dr. Farhan Siddiqui",
+      "department": "Diagnostics & Lab",
+      "qualification": "MD (Pathology)",
+      "languages": ["English", "Hindi"],
+      "consultation_fee_inr": 450,
+      "room_number": "G05",
+      "opd_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+    }
+  ]
+}
